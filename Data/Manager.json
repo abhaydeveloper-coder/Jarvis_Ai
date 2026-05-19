@@ -1,0 +1,31 @@
+{
+    "task_memory": {
+        "task_1": {
+            "title": "Build Jarvis",
+            "due": "Tonight"
+        },
+        "2025-07-18 18:39:06": "go for rest play music"
+    },
+    "reminder_memory": [
+        "Drink water at 5 PM",
+        {
+            "text": "drink water at  8: 00 am",
+            "time": "2025-07-18 18:37:35"
+        },
+        {
+            "text": "call mom",
+            "time": "2025-07-18 18:38:09"
+        }
+    ],
+    "user_preferences": {
+        "likes": [
+            "burger",
+            "to do coding"
+        ],
+        "dislikes": [
+            "spinach"
+        ],
+        "name": "Abhay",
+        "mood": "sad"
+    }
+}

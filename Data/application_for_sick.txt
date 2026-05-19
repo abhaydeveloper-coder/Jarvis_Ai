@@ -1,0 +1,18 @@
+Here is a sample application for sick leave:
+**Application for Sick Leave**
+To: [Manager's Name]
+[Company/Organization Name]
+[Date]
+Dear [Manager's Name],
+I am writing to request a sick leave for [number] days, from [start date] to [end date], due to [briefly mention the reason for your sickness, e.g. illness, medical procedure, etc.].
+Unfortunately, I am currently unwell and am unable to come to work. I am undergoing [mention any medical treatment or consultation you are undergoing] and need some time to recover.
+I apologize for any inconvenience this may cause and will do my best to catch up on any missed work as soon as I am feeling better. I will keep you updated on my status and will provide a doctor's note if required.
+I would appreciate it if you could approve my request for sick leave. If there is any additional information you need from me, please let me know.
+Thank you for your understanding and support.
+Sincerely,
+[Your Name]
+**Note:**
+* Make sure to customize the application according to your company's policies and procedures.
+* Include any necessary details, such as the dates of your absence, the reason for your sickness, and any supporting documentation you may need to provide.
+* Be sincere and professional in your tone.
+* Keep a copy of the application for your records.

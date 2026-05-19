@@ -1,0 +1,7 @@
+{
+    "topic": "Artificial Intelligence",
+    "chunks": {
+        "raw_summary": "Here is the structured content in a JSON object:\n\n```\n{\n  \"introduction\": \"Artificial intelligence (AI) is the capability of computational systems to perform tasks typically associated with human intelligence, such as learning, reasoning, problem-solving, perception, and decision-making. It is a field of research in computer science that develops and studies methods and software that enable machines to perceive their environment and use learning and intelligence to take actions that maximize their chances of achieving defined goals.\",\n  \"types\": null,\n  \"applications\": null,\n  \"benefits\": null,\n  \"challenges\": null\n}\n```\n\nNote that the original text does not mention specific types, applications, benefits, or challenges of Artificial Intelligence, so those fields are left null."
+    },
+    "last_updated": "2025-07-08 20:26:58.567077"
+}

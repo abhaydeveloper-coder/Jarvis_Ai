@@ -1,0 +1,51 @@
+Here is a simple C code to create a basic calculator that can perform addition, subtraction, multiplication, and division:
+```
+#include <stdio.h>
+int main() {
+int choice;
+float num1, num2, result;
+printf("Simple Calculator\n");
+printf("1. Addition\n");
+printf("2. Subtraction\n");
+printf("3. Multiplication\n");
+printf("4. Division\n");
+printf("Enter your choice (1/2/3/4): ");
+scanf("%d", &choice);
+printf("Enter two numbers: ");
+scanf("%f %f", &num1, &num2);
+switch (choice) {
+case 1:
+result = num1 + num2;
+printf("Result: %.2f + %.2f = %.2f\n", num1, num2, result);
+break;
+case 2:
+result = num1 - num2;
+printf("Result: %.2f - %.2f = %.2f\n", num1, num2, result);
+break;
+case 3:
+result = num1 * num2;
+printf("Result: %.2f * %.2f = %.2f\n", num1, num2, result);
+break;
+case 4:
+if (num2 != 0) {
+result = num1 / num2;
+printf("Result: %.2f / %.2f = %.2f\n", num1, num2, result);
+} else {
+printf("Error: Division by zero!\n");
+}
+break;
+default:
+printf("Invalid choice!\n");
+break;
+}
+return 0;
+}
+```
+Here's how the code works:
+1. The program first prints a menu to the user, asking them to choose an operation (addition, subtraction, multiplication, or division).
+2. The user enters their choice (1, 2, 3, or 4) using `scanf`.
+3. The program then asks the user to enter two numbers using `scanf`.
+4. The program uses a `switch` statement to perform the chosen operation based on the user's input.
+5. For each operation, the program calculates the result and prints it to the screen using `printf`.
+6. If the user chooses division and the second number is zero, the program prints an error message.
+Note that this is a very basic calculator, and you may want to add more features (such as handling multiple operators, or allowing the user to enter expressions).
